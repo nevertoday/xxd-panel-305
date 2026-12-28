@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 305｜Cut-Paper Totem: keeps the photo and reduces its subject to one bold folk-modern symbol that looks cut from paper and screenprinted — a strong simple outline, a few rounded or geometric flat shapes, irregular cut edges with a thin white paper rim, uneven ink, screenprint grain, paper fibre and slight misregistration, slightly naive and asymmetric. A warm limited palette such as coral, warm yellow, plant green, mist blue and cream in a main, support and accent hierarchy, wide whitespace, and at most a tiny hand-printed brand-style word; no ordinary titles or captions. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-305 or asks for a cut-paper, screenprint folk icon or handmade cultural logo from a photo.",
-  "short_description": "剪纸图腾：把照片主体剪成一枚切边不规则、带丝网颗粒的民艺现代符号",
+  "short_description": "白缝粗轮廓·丝网套印·棉麻小门帘：把照片主体剪成一枚切边不规则、带丝网颗粒的民艺现代符号",
   "zh-CN": {
-    "name": "剪纸图腾",
+    "name": "白缝粗轮廓·丝网套印·棉麻小门帘",
+    "old_name": "剪纸图腾",
+    "open": "米白的粗纸上压着斑驳的色块，墨里还漏着白点。不管是钢叉还是便当盒，到了这儿都成了民艺标志。",
+    "points": [
+      {
+        "title": "凭空添出一轮太阳",
+        "text": "钢叉翻地那张，深棕色把叉子和泥块印得沉甸甸的。原图里没拍到太阳，成品在叉肩后面添了一轮暖黄的太阳。靠这团暖黄往上托着，底下那堆重泥才显得松快。",
+        "sample": "sample-01.png"
+      },
+      {
+        "title": "借草地的绿印石头",
+        "text": "石雕日晷那张，把草地的深绿借来印了灰石盘。粗粝露白的墨印落在外圈和盘身，内盘则用绿墨印出纹样。盘身和影子归成了一色，中间那根姜黄铜针就顺势立了出来。",
+        "sample": "sample-06.png"
+      }
+    ],
+    "trick": "提示词里的「轻微白色边缘」，管的就是色块交界处那道细纸白。它不用黑线，靠纸底就能把叶片和棱面切开。你要是做扁平色块图，再搭上「油墨覆盖不均」，画面就不黏糊，还带着印制感。",
+    "trick_prompt": "米白纤维纸底的民艺丝网版画，主体概括为圆润大色块，交界留轻微白色边缘与不规则切边；颜色取自原图、分色套印，带油墨覆盖不均颗粒，大面积留白。",
+    "when": "拍器物或者植物的时候用：农具、便当盒、龟背竹，或者路边的石墩。",
     "tagline": "保留原照片，把主体剪成一枚缩小后也认得出的剪纸丝网民艺符号。",
     "look": "照片保持原样，设计部分把主体压成大胆简洁的外轮廓，用少量圆润或几何的纯色块拼成，比例略夸张、不完全对称，像手剪出来的。切边不规则，边上露一点白纸边，丝网油墨覆盖不匀，纸纤维和轻微套色偏差都看得见。颜色从照片里挑最有生气的几种，变成珊瑚红、暖黄、植物绿、雾蓝、奶油白这类温暖色，分主色、辅助色和一处点睛。符号四周大片留白；文字最多是一小行像品牌标识的手工印刷字，没有普通标题和说明。",
     "traits": ["剪纸色块", "丝网图标", "民艺现代", "鲜明暖色", "单一符号"],
