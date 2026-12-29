@@ -1,5 +1,5 @@
 {
-  "skill_description": "XXD Panel 305｜Cut-Paper Totem: keeps the photo and reduces its subject to one bold folk-modern symbol that looks cut from paper and screenprinted — a strong simple outline, a few rounded or geometric flat shapes, irregular cut edges with a thin white paper rim, uneven ink, screenprint grain, paper fibre and slight misregistration, slightly naive and asymmetric. A warm limited palette such as coral, warm yellow, plant green, mist blue and cream in a main, support and accent hierarchy, wide whitespace, and at most a tiny hand-printed brand-style word; no ordinary titles or captions. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-305 or asks for a cut-paper, screenprint folk icon or handmade cultural logo from a photo.",
+  "skill_description": "XXD Panel 305｜White-Edged Shapes · Layered Screenprint · Linen Door Curtain: keeps the photo and reduces its subject to one bold folk-modern symbol that looks cut from paper and screenprinted — a strong simple outline, a few rounded or geometric flat shapes, irregular cut edges with a thin white paper rim, uneven ink, screenprint grain, paper fibre and slight misregistration, slightly naive and asymmetric. A warm limited palette such as coral, warm yellow, plant green, mist blue and cream in a main, support and accent hierarchy, wide whitespace, and at most a tiny hand-printed brand-style word; no ordinary titles or captions. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-305 or asks for a cut-paper, screenprint folk icon or handmade cultural logo from a photo. Formerly Cut-Paper Totem.",
   "short_description": "白缝粗轮廓·丝网套印·棉麻小门帘：把照片主体剪成一枚切边不规则、带丝网颗粒的民艺现代符号",
   "zh-CN": {
     "name": "白缝粗轮廓·丝网套印·棉麻小门帘",
@@ -35,7 +35,24 @@
     ]
   },
   "en": {
-    "name": "Cut-Paper Totem",
+    "name": "White-Edged Shapes · Layered Screenprint · Linen Door Curtain",
+    "old_name": "Cut-Paper Totem",
+    "open": "On rough cream paper, mottled blocks of colour sit on the surface, with little white flecks showing through the ink. Here, whether it's a garden fork or a lunch box, each becomes a folk-art motif.",
+    "points": [
+      {
+        "title": "A sun added from nowhere",
+        "text": "In the garden fork image, dark brown gives the fork and clods of earth a weighty, printed look. There's no sun in the original photo, but the finished image adds a warm yellow one behind the fork's shoulder. That patch of warmth lifts the heavy earth below and makes it feel lighter.",
+        "sample": "sample-01.png"
+      },
+      {
+        "title": "Borrowing the grass's green for stone",
+        "text": "In the stone sundial image, the grass's deep green is borrowed to print the stone dial. Rough, white-flecked ink marks the outer ring and the body of the dial, while green ink prints the pattern on its inner face. The dial's body and its shadow merge into one colour, letting the ochre-yellow brass pointer stand out.",
+        "sample": "sample-06.png"
+      }
+    ],
+    "trick": "The prompt phrase “slight white edging” refers to the fine strips of paper white where colour blocks meet. They separate leaves and facets without black outlines, using the paper itself. For flat-colour images, pair it with “uneven ink coverage” to keep the image from feeling muddy and give it a printed look.",
+    "trick_prompt": "Folk-art screenprint on an ivory fibrous paper ground, the subject simplified into large rounded colour shapes, with slight white edging and irregular cut edges where they meet; colours drawn from the original photo, screenprint with colour-separated overprinting, grain from uneven ink coverage, generous blank space.",
+    "when": "Use it for photos of objects or plants: a farm tool, a lunch box, a monstera, or a stone block by the roadside.",
     "tagline": "Keeps your photo and cuts the subject into one screenprinted folk symbol that still reads when tiny.",
     "look": "The photo stays as it is. The design presses the subject into a bold, simple outline built from a few rounded or geometric flat shapes, with slightly exaggerated, not quite symmetrical proportions, as if cut by hand. Edges are irregular with a sliver of white paper showing, the screenprint ink lies unevenly, and paper fibre and slight misregistration are visible. The liveliest colours of the photo become warm hues such as coral, warm yellow, plant green, mist blue and cream, ranked as a main colour, a support colour and one accent. Wide whitespace surrounds the symbol; text is at most one small hand-printed brand-style word, never an ordinary title or caption.",
     "traits": ["Cut-paper blocks", "Screenprint icon", "Folk modern", "Bright warm colours", "Single symbol"],
@@ -51,10 +68,27 @@
     ]
   },
   "ja": {
-    "name": "切り絵トーテム",
-    "tagline": "写真はそのままに、主役を小さくしても見分けられる、切り絵とシルクスクリーンの民藝シンボルにします。",
+    "name": "白ふちの太い輪郭・シルクスクリーンの重ね刷り・綿麻のれん",
+    "old_name": "切り絵トーテム",
+    "open": "生成り色のざら紙に、かすれた色面が重なっています。インクには白い点もちらほら。農具のフォークも弁当箱も、ここでは民芸のシンボルに変わります。",
+    "points": [
+      {
+        "title": "太陽をひとつ描き足す",
+        "text": "農具のフォークで土を返す絵では、濃い茶色がフォークと土の塊をずっしり刷り出しています。元の写真には太陽が写っていませんが、絵ではフォークの肩の後ろに、黄みの強い太陽がひとつ加わっています。この暖かい黄色が全体を上へ引き上げるので、重たい土の山も軽やかに見えます。",
+        "sample": "sample-01.png"
+      },
+      {
+        "title": "草地の緑を石に借りる",
+        "text": "石彫りの日時計の絵では、草地の深い緑を借りて灰色の石盤を刷っています。ざらついた白抜けのあるインクが外周と盤の側面にのり、内側の盤面には緑のインクで模様が刷られています。盤の側面と影がひとつの色にまとまり、中央の黄土がかった金色の銅の針がすっと立ち上がります。",
+        "sample": "sample-06.png"
+      }
+    ],
+    "trick": "プロンプトの「わずかな白ふち」は、色面の境目にできる細い紙の白を指します。黒い線を引かず、紙の地色で葉や稜面を切り分けます。平らな色面の絵を作るなら、「インクの不均一な乗り」も組み合わせると、色がべったりせず、印刷らしい手触りが出ます。",
+    "trick_prompt": "生成り色の繊維紙を使った民芸風シルクスクリーン版画。主役は丸みのある大きな色面にまとめ、境目にはわずかな白ふちと不規則な切り口を残す。色は元の写真から選び、色ごとに重ね刷りする。インクの不均一な乗りによる粒子感を加え、広い余白を取る。",
+    "when": "農具や弁当箱、モンステラ、道ばたの石の台座など、器物や植物を撮るときに使えます。",
+    "tagline": "元の写真を残し、主役を小さくしても見分けられる、切り絵のシルクスクリーン民芸シンボルに仕立てます。",
     "look": "写真はそのまま残し、デザイン側は主役を大胆でシンプルな外形にまとめ、丸みのある形や幾何学的な形の色面を少しだけ組み合わせます。比率はやや誇張され、左右も完全には揃わず、手で切ったように見えます。切り口は不揃いで白い紙の縁が少しのぞき、シルクスクリーンのインクのむら、紙の繊維、わずかな版ずれも見えます。写真のいちばん生き生きした色を、コーラル、暖かい黄、植物の緑、霧のような青、クリームといった温かい色に置き換え、メイン、サブ、差し色に分けます。周りは大きな余白で、文字はあってもブランド表記のような手刷り風の小さな一語だけ、普通の見出しや説明文は入れません。",
-    "traits": ["切り絵の色面", "シルクスクリーンのアイコン", "民藝モダン", "鮮やかな暖色", "ひとつのシンボル"],
+    "traits": ["切り絵の色面", "シルクスクリーンのアイコン", "モダン民芸", "鮮やかな暖色", "単一のシンボル"],
     "good": [
       "ふっくらしてシルエットのはっきりした主役：雄鶏、ティーポット、小さな家、実のなる木",
       "色が生き生きした日常写真：果物屋のオレンジ、赤いポスト、鉢植え",
@@ -67,10 +101,27 @@
     ]
   },
   "ko": {
-    "name": "종이 오림 토템",
-    "tagline": "원래 사진은 그대로 두고, 주인공을 작게 줄여도 알아볼 수 있는 종이 오림 실크스크린 민예 심벌로 만듭니다.",
+    "name": "흰 틈 굵은 윤곽 · 실크스크린 오버프린트 · 면마 문발",
+    "old_name": "종이 오림 토템",
+    "open": "미색의 거친 종이 위에 얼룩진 색면이 찍혀 있고, 잉크 사이로 흰 점도 비쳐요. 쇠스랑이든 도시락통이든 여기서는 민예풍 표식이 돼요.",
+    "points": [
+      {
+        "title": "없던 해를 하나 찍어 넣기",
+        "text": "쇠스랑으로 흙을 뒤집는 그림에서는 짙은 갈색으로 쇠스랑과 흙덩이를 묵직하게 찍었어요. 원본 사진에는 해가 없는데, 완성된 그림은 쇠스랑의 어깨 뒤에 따뜻한 노란 해를 하나 더했어요. 이 따뜻한 노란빛이 뒤에서 받쳐 주니 아래의 무거운 흙더미가 한결 여유로워 보여요.",
+        "sample": "sample-01.png"
+      },
+      {
+        "title": "풀밭의 초록으로 돌을 찍기",
+        "text": "돌로 만든 해시계 그림은 풀밭의 짙은 초록을 빌려 회색 돌 원반을 찍었어요. 거칠게 찍혀 흰 바탕이 드러나는 잉크 자국이 바깥 테두리와 원반 몸체에 남고, 안쪽 원반에는 초록 잉크로 무늬를 찍었어요. 해시계 몸체와 그림자를 한 색으로 묶으니, 가운데의 황토빛 구리 침이 자연스럽게 도드라져요.",
+        "sample": "sample-06.png"
+      }
+    ],
+    "trick": "프롬프트의 '약간의 흰 가장자리'는 색면이 만나는 곳에 남는 가는 종이빛 틈을 말해요. 검은 선 없이도 종이 바탕만으로 잎과 면의 모서리를 갈라 보여 줘요. 평면 색면 그림을 만들 때 '잉크가 고르지 않게 덮인 질감'을 함께 넣으면 그림이 뭉개지지 않고 인쇄한 느낌도 살아나요.",
+    "trick_prompt": "미색 섬유 종이 바탕의 민예풍 실크스크린 판화, 주인공을 둥글고 큰 색면으로 단순화하고, 색면 경계에 약간의 흰 가장자리와 불규칙한 절단면을 남김; 원본 사진에서 가져온 색으로 색 분판 오버프린트, 잉크가 고르지 않게 덮인 질감과 입자감, 넓은 여백.",
+    "when": "농기구, 도시락통, 몬스테라나 길가의 돌기둥처럼 물건이나 식물을 그림으로 만들 때 써요.",
+    "tagline": "원본 사진은 그대로 두고, 주인공을 작게 줄여도 알아볼 수 있는 종이 오리기 실크스크린 민예풍 기호 하나로 만들어요.",
     "look": "사진은 그대로 두고, 디자인 쪽은 주인공을 대담하고 단순한 외곽선으로 줄여 둥글거나 기하학적인 단색 면 몇 개로 짜 맞춥니다. 비율은 살짝 과장되고 좌우도 완전히 같지 않아 손으로 오린 것처럼 보입니다. 가장자리는 들쭉날쭉하고 흰 종이 테두리가 조금 드러나며, 실크스크린 잉크의 얼룩, 종이 섬유, 살짝 어긋난 색판도 보입니다. 사진에서 가장 생기 있는 색을 코랄, 따뜻한 노랑, 식물 초록, 안개 낀 파랑, 크림 같은 따뜻한 색으로 바꿔 주색, 보조색, 포인트로 나눕니다. 둘레는 넓게 비우고, 글자는 있어도 브랜드 표기 같은 작은 손인쇄 느낌의 한 단어뿐이며 일반 제목이나 설명은 넣지 않습니다.",
-    "traits": ["종이 오림 색면", "실크스크린 아이콘", "민예 모던", "선명한 난색", "단일 심벌"],
+    "traits": ["종이 오리기 색면", "실크스크린 아이콘", "현대 민예풍", "선명한 난색", "하나의 기호"],
     "good": [
       "통통하고 실루엣이 분명한 주인공: 수탉, 찻주전자, 작은 집, 열매 달린 나무",
       "색이 생기 있는 일상 사진: 과일 가게의 오렌지, 빨간 우체통, 화분 속 식물",
@@ -83,10 +134,27 @@
     ]
   },
   "ar": {
-    "name": "طوطم الورق المقصوص",
-    "tagline": "يحتفظ بصورتك ويقصّ عنصرها في رمز شعبي مطبوع بالشاشة الحريرية يبقى مقروءاً حتى بحجم صغير.",
+    "name": "أشكال بفواصل بيضاء · طباعة حريرية متراكبة · ستارة كتان صغيرة",
+    "old_name": "طوطم الورق المقصوص",
+    "open": "تظهر على ورق خشن بلون عاجي كتل لونية مبقّعة، وتتخلل الحبر نقاط بيضاء. هنا، تتحول الشوكة الزراعية أو علبة بنتو إلى رمز من الفن الشعبي.",
+    "points": [
+      {
+        "title": "شمس تظهر من العدم",
+        "text": "في صورة الشوكة الزراعية وهي تقلب التراب، تبدو الشوكة وكتل الطين مطبوعة باللون البني الداكن، فتكتسب ثقلاً واضحاً. لا تظهر الشمس في الصورة الأصلية، لكن الرسم النهائي يضيف شمساً بلون أصفر ذهبي دافئ خلف كتف الشوكة. هذه البقعة الدافئة ترفع التكوين بصرياً، فتبدو كومة الطين الثقيلة في الأسفل أكثر خفة.",
+        "sample": "sample-01.png"
+      },
+      {
+        "title": "أخضر العشب يطبع الحجر",
+        "text": "في صورة المزولة الحجرية المنحوتة، يستعير قرص المزولة اللون الأخضر الداكن من العشب. تبدو الطبعة خشنة وتتخللها مساحات بيضاء على الحلقة الخارجية وجسم القرص، بينما تظهر على القرص الداخلي أنماط مطبوعة بالحبر الأخضر. يندمج جسم القرص مع الظل في لون واحد، فتبرز الإبرة النحاسية ذات اللون الأصفر الكركمي في الوسط.",
+        "sample": "sample-06.png"
+      }
+    ],
+    "trick": "«حافة بيضاء خفيفة» في الموجّه تعني شريطاً رفيعاً من بياض الورق عند التقاء الكتل اللونية. لا تحتاج الصورة إلى خط أسود؛ فبياض الورق وحده يفصل بين الأوراق والأوجه. عند صنع صورة بكتل لونية مسطحة، أضف إليها «تغطية غير متساوية بالحبر»؛ فذلك يمنع تداخل الألوان ويمنح الصورة إحساساً بالطباعة.",
+    "trick_prompt": "طباعة شعبية بالشاشة الحريرية على ورق ليفي بلون عاجي، اختزال العنصر الرئيسي إلى كتل لونية كبيرة ومستديرة، حافة بيضاء خفيفة بقصّ غير منتظم عند التقاء الألوان، ألوان مستمدة من الصورة الأصلية ومطبوعة بطبقات منفصلة، ملمس حُبيبي مع تغطية غير متساوية بالحبر، مساحات واسعة فارغة.",
+    "when": "استخدم هذا الأسلوب عند تصوير الأدوات أو النباتات: أداة زراعية، علبة طعام، نبات مونستيرا، أو عمود حجري قصير بجانب الطريق.",
+    "tagline": "يحافظ على الصورة الأصلية، ويحوّل العنصر الرئيسي إلى رمز من القصاصات الورقية والطباعة بالشاشة الحريرية، يظل واضحاً حتى عند تصغيره.",
     "look": "تبقى الصورة كما هي، ويضغط التصميم العنصر في خط خارجي جريء وبسيط مبني من بضعة أشكال مسطحة مستديرة أو هندسية، بنِسب مبالغ فيها قليلاً وتناظر غير تام، كأنه مقصوص باليد. الحواف غير منتظمة يظهر منها شريط رفيع من الورق الأبيض، والحبر غير متساوٍ، مع ألياف الورق وانزياح طفيف في الألوان. تتحول أكثر ألوان الصورة حيوية إلى ألوان دافئة مثل المرجاني والأصفر الدافئ والأخضر النباتي والأزرق الضبابي والكريمي، مرتبة بين لون رئيسي ولون مساند ولمسة بارزة. تحيط بالرمز مساحة فارغة واسعة، والنص إن وُجد كلمة صغيرة واحدة بطابع الطباعة اليدوية كاسم علامة، من دون عناوين أو شروح عادية.",
-    "traits": ["مساحات ورق مقصوص", "أيقونة شاشة حريرية", "شعبي حديث", "ألوان دافئة زاهية", "رمز واحد"],
+    "traits": ["كتل لونية من قصاصات الورق", "أيقونة مطبوعة بالشاشة الحريرية", "فن شعبي معاصر", "ألوان دافئة زاهية", "رمز واحد"],
     "good": [
       "عناصر ممتلئة واضحة الظل: ديك، إبريق شاي، كوخ صغير، شجرة مثمرة",
       "صور يومية بألوان حيّة: برتقالة في كشك فاكهة، صندوق بريد أحمر، نبتة في أصيص",

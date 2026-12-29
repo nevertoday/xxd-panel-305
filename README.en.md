@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 305｜Cut-Paper Totem
+# XXD Panel 305｜White-Edged Shapes · Layered Screenprint · Linen Door Curtain
 
 **Keeps your photo and cuts the subject into one screenprinted folk symbol that still reads when tiny.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+On rough cream paper, mottled blocks of colour sit on the surface, with little white flecks showing through the ink. Here, whether it's a garden fork or a lunch box, each becomes a folk-art motif.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-01.png" alt="A sun added from nowhere"><br><strong>A sun added from nowhere</strong><br>In the garden fork image, dark brown gives the fork and clods of earth a weighty, printed look. There's no sun in the original photo, but the finished image adds a warm yellow one behind the fork's shoulder. That patch of warmth lifts the heavy earth below and makes it feel lighter.</td>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-06.png" alt="Borrowing the grass&#x27;s green for stone"><br><strong>Borrowing the grass's green for stone</strong><br>In the stone sundial image, the grass's deep green is borrowed to print the stone dial. Rough, white-flecked ink marks the outer ring and the body of the dial, while green ink prints the pattern on its inner face. The dial's body and its shadow merge into one colour, letting the ochre-yellow brass pointer stand out.</td>
+  </tr>
+</table>
+
+**Steal this trick:** The prompt phrase “slight white edging” refers to the fine strips of paper white where colour blocks meet. They separate leaves and facets without black outlines, using the paper itself. For flat-colour images, pair it with “uneven ink coverage” to keep the image from feeling muddy and give it a printed look.
+
+Copy this line:
+
+> Folk-art screenprint on an ivory fibrous paper ground, the subject simplified into large rounded colour shapes, with slight white edging and irregular cut edges where they meet; colours drawn from the original photo, screenprint with colour-separated overprinting, grain from uneven ink coverage, generous blank space.
+
+**When to use it:** Use it for photos of objects or plants: a farm tool, a lunch box, a monstera, or a stone block by the roadside.
+
+**Formerly:** Cut-Paper Totem<br>**Keywords:** Cut-paper blocks · Screenprint icon · Folk modern · Bright warm colours · Single symbol
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 305 prompt.
 
-- **What it looks like:** The photo stays as it is. The design presses the subject into a bold, simple outline built from a few rounded or geometric flat shapes, with slightly exaggerated, not quite symmetrical proportions, as if cut by hand. Edges are irregular with a sliver of white paper showing, the screenprint ink lies unevenly, and paper fibre and slight misregistration are visible. The liveliest colours of the photo become warm hues such as coral, warm yellow, plant green, mist blue and cream, ranked as a main colour, a support colour and one accent. Wide whitespace surrounds the symbol; text is at most one small hand-printed brand-style word, never an ordinary title or caption.
-- **Keywords:** Cut-paper blocks · Screenprint icon · Folk modern · Bright warm colours · Single symbol
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 
